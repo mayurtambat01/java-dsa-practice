@@ -21,5 +21,6 @@ public class LargestOfThreeNumbers {
         }else{
             System.out.println("Largest Number Between Three Numbers is "+num3);
         }
+        s.close();
     }
 }

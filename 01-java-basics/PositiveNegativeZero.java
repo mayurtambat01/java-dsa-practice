@@ -13,6 +13,6 @@ public class PositiveNegativeZero {
         }else{
             System.out.println("Your Number "+num+" is Zero");
         }
-
+        s.close();
     }
 }
