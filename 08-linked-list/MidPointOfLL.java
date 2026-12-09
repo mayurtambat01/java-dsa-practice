@@ -37,12 +37,4 @@ public class MidPointOfLL {
         System.out.println("Mid point of list is: "+mid.data);
     }
 }
-class Node<T>{
-    T data;
-    Node<T> next;
 
-    Node(T data){
-        this.data = data;
-        next = null;
-    }
-}
