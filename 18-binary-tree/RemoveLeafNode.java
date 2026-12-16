@@ -44,6 +44,5 @@ public class RemoveLeafNode {
         BinaryTree<Integer> root = takeInput(s);
         BinaryTree<Integer> newRoot = removeLeaf(root);
         print(newRoot);
-
     }
 }
