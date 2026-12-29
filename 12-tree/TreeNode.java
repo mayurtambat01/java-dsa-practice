@@ -7,6 +7,6 @@ public class TreeNode<T> {
 
     public TreeNode(T data){
         this.data = data;
-        children = new ArrayList<>();
+        children = new ArrayList<TreeNode<T>>();
     }
 }
